@@ -37,9 +37,3 @@ No backend. No build step. Runs entirely in the browser.
 
 ---
 
-## 🚀 Getting Started
-
-### 1️⃣ Clone or Download
-
-```bash
-git clone <your-repo-url>
